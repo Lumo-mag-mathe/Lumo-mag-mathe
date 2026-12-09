@@ -1,0 +1,4 @@
+{
+  "logic": ["js/config.js", "js/math/format.js", "js/math/generator.js", "js/math/validator.js", "js/math/hints.js", "js/learn/learn.js", "js/core/storage.js", "js/core/rewards.js", "js/game/levels.js", "js/game/engine.js"],
+  "browser": ["js/game/audio.js", "js/game/renderer.js", "js/game/runner.js", "js/ui/app.js"]
+}
